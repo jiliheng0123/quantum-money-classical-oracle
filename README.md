@@ -3,7 +3,8 @@
 **Liheng Ji** · Tsinghua University  
 [jlh23@mails.tsinghua.edu.cn](mailto:jlh23@mails.tsinghua.edu.cn)
 
-**Preliminary manuscript — December 18, 2026**
+> **Draft under review by the author.** The author has not yet read the entire manuscript or independently verified every proof and citation. All claims are provisional. The author used OpenAI ChatGPT extensively to develop the questions, constructions and proofs, draft the text and write the verification code. See the disclosure on page 14.
+
 
 [Read the full paper (PDF)](./quantum-money.pdf)
 
